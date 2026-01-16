@@ -1,7 +1,7 @@
 /**
  * @description Flow-invocable Apex class that converts text or file content to Base64 encoding.
  *              Useful for preparing data for REST API payloads.
- * @author WSM API Tools
+ * @author We Summit Mountains
  * @date 2026-01-07
  */
 public with sharing class wsm_flow_convertToBase64 {

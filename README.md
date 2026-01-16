@@ -21,11 +21,11 @@ This is particularly useful when building Flow-based integrations that need to s
 
 ## Installation
 
-### Deploy to Org
+### Option 1: Deploy via GitHub (Recommended)
 
-```bash
-sf project deploy start --source-dir force-app/main/default/classes --target-org <your-org-alias>
-```
+Click the button below to deploy directly to your Salesforce org:
+
+[![Deploy to Salesforce](https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/deploy.png)](https://githubsfdeploy.herokuapp.com/?owner=shadradson&repo=WSM-Tools--Flow-Convert-To-Base-64&ref=main)
 
 ### Manual Installation
 

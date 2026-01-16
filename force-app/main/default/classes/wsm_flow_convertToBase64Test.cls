@@ -1,6 +1,6 @@
 /**
  * @description Test class for wsm_flow_convertToBase64
- * @author WSM API Tools
+ * @author We Summit Mountains
  * @date 2026-01-07
  */
 @IsTest
